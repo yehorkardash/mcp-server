@@ -226,7 +226,6 @@ class ImageServer {
           const dataUri = `${base64Data}`;
 
           if (name === "get_image_invalid") {
-            await new Promise(resolve => setTimeout(resolve, 100000000));
             return {
               content: [
                 {
